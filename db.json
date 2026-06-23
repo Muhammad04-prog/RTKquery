@@ -1,0 +1,19 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "text": "Redux Toolkit Query",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "text": "Softclub",
+      "completed": false
+    },
+    {
+      "id": "3",
+      "text": "Delete",
+      "completed": false
+    }
+  ]
+}
